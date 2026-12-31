@@ -1,12 +1,12 @@
 module github.com/jojomi/zeit
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/jinzhu/now v1.1.5
 	github.com/juju/errors v1.0.0
 	github.com/stretchr/testify v1.8.4
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 )
 
 require (
